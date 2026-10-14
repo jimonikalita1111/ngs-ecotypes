@@ -1,0 +1,9 @@
+cell_type,B-cells,CAFs,Cancer Epithelial,Endothelial,Myeloid,Normal Epithelial,PVL,Plasmablasts,T-cells
+B cells,2987,0,9,0,19,0,0,2,19
+CAFs,0,5997,11,2,0,0,37,0,4
+Endothelial cells,3,3,4,7187,27,0,11,0,8
+Epithelial cells,19,20,22107,1,16,3733,6,16,172
+Myeloid cells,42,19,8,19,8939,0,2,0,17
+PVL cells,0,275,22,4,0,0,5160,2,4
+Plasma cells,50,1,1,1,3,0,0,3346,72
+T/NK cells,6,0,7,19,24,0,0,4,34385
