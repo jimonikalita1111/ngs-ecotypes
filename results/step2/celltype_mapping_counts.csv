@@ -1,0 +1,9 @@
+cell_type,B.cells,CD4.T.cells,CD8.T.cells,Dendritic.cells,Endothelial.cells,Epithelial.cells,Fibroblasts,Mast.cells,Monocytes.and.Macrophages,NK.cells,PCs,PMNs,not scored
+B cells,3036,0,0,0,0,0,0,0,0,0,0,0,0
+CAFs,0,0,0,0,0,0,6051,0,0,0,0,0,0
+Endothelial cells,0,0,0,0,7243,0,0,0,0,0,0,0,0
+Epithelial cells,0,0,0,0,0,26090,0,0,0,0,0,0,0
+Myeloid cells,0,0,0,1313,0,0,0,2,7604,0,0,41,86
+PVL cells,0,0,0,0,0,0,0,0,0,0,0,0,5467
+Plasma cells,0,0,0,0,0,0,0,0,0,0,3474,0,0
+T/NK cells,0,18743,11883,0,0,0,0,0,0,3517,0,0,302
