@@ -1,0 +1,12 @@
+source_type,B.cells,CD4.T.cells,CD8.T.cells,Dendritic.cells,Endothelial.cells,Epithelial.cells,Fibroblasts,Monocytes.and.Macrophages,NK.cells,PCs,PVL
+B.cells,75,299,577,140,58,41,25,497,283,0,4
+CD4.T.cells,128,984,1463,197,334,200,100,1212,979,2,26
+CD8.T.cells,37,349,613,83,132,67,32,469,303,7,7
+Dendritic.cells,68,269,448,306,85,92,46,791,221,3,13
+Endothelial.cells,254,1023,804,254,958,426,502,1080,639,66,127
+Epithelial.cells,330,856,419,229,549,821,240,992,536,46,41
+Fibroblasts,936,2359,898,381,2114,1333,2068,2327,1108,188,418
+Monocytes.and.Macrophages,391,1428,1459,598,857,665,1017,3877,970,28,161
+NK.cells,81,489,582,89,210,129,66,548,522,4,19
+PCs,14,83,171,35,15,56,12,103,76,12,1
+PVL,141,570,315,74,233,137,150,391,296,20,54
